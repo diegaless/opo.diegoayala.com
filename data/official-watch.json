@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initializedAt": "2026-07-21T20:33:31Z",
-  "updatedAt": "2026-11-20T15:41:45Z",
+  "updatedAt": "2026-11-23T18:39:35Z",
   "schedule": "daily",
   "status": "monitoring",
   "alerts": [
@@ -354,7 +354,7 @@
         "convocatoria",
         "publicaciones"
       ],
-      "checkedAt": "2026-11-20T15:41:45Z",
+      "checkedAt": "2026-11-23T18:39:35Z",
       "monitorStatus": "active",
       "fingerprint": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "entryCount": 0,
@@ -369,7 +369,7 @@
         "convocatoria",
         "instancia"
       ],
-      "checkedAt": "2026-11-20T15:41:45Z",
+      "checkedAt": "2026-11-23T18:39:35Z",
       "monitorStatus": "active",
       "fingerprint": "78839c62d2cf30eb2ddd27a2c3bb8d1669d2b436f81affbd8702bdb538bfe077",
       "entryCount": 13,
@@ -398,13 +398,11 @@
         "convocatoria",
         "publicaciones"
       ],
-      "checkedAt": "2026-11-20T15:41:45Z",
+      "checkedAt": "2026-11-23T18:39:35Z",
       "monitorStatus": "active",
-      "fingerprint": "3738b502b54f05acd14c5b28a5e297cf775150b2315ffeb58591154e6a0db7c0",
-      "entryCount": 1,
-      "entries": [
-        "Fri, 20 Nov 2026 07:55:14 +0000 · Convocatoria de acto presencial para la cobertura de un puesto de la especialidad de Procesos de Diagnósticos Clínicos y Productos Ortoprotésicos en el IES Ingeniero de la Cierav | https://rrhheducacion.carm.es/convocatoria-de-acto-presencial-para-la-cobertura-de-un-puesto-de-la-especialidad-de-procesos-de-diagnosticos-clinicos-y-productos-ortoprotesicos-en-el-ies-ingeniero-de-la-cierav/"
-      ]
+      "fingerprint": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "entryCount": 0,
+      "entries": []
     },
     {
       "id": "borm-pes-selectivo",
@@ -415,7 +413,7 @@
         "convocatoria",
         "publicaciones"
       ],
-      "checkedAt": "2026-11-20T15:41:45Z",
+      "checkedAt": "2026-11-23T18:39:35Z",
       "monitorStatus": "active",
       "fingerprint": "9b3c079f5f4cfee1fb0cfd163f837d86c61a2916b891b2565f66cb66e055688c",
       "entryCount": 9,
