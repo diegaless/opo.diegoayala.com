@@ -1,10 +1,28 @@
 {
   "version": 1,
   "initializedAt": "2026-07-21T20:33:31Z",
-  "updatedAt": "2026-11-23T18:39:35Z",
+  "updatedAt": "2026-11-26T17:13:58Z",
   "schedule": "daily",
-  "status": "monitoring",
+  "status": "partial",
   "alerts": [
+    {
+      "id": "e1d5ef005526",
+      "detectedAt": "2026-11-26T17:13:58Z",
+      "sourceId": "carm-rrhh-feed",
+      "sourceName": "CARM RRHH · Novedades PES e Informática",
+      "sourceUrl": "https://rrhheducacion.carm.es/feed/",
+      "categories": [
+        "convocatoria",
+        "publicaciones"
+      ],
+      "status": "review-required",
+      "title": "Cambio oficial detectado: convocatoria, publicaciones",
+      "added": [
+        "Thu, 26 Nov 2026 08:45:48 +0000 · 26/11/2026-Relación vacantes sin cubrir Secundaria y otros cuerpos | https://rrhheducacion.carm.es/26-11-2026-relacion-vacantes-sin-cubrir-secundaria-y-otros-cuerpos/",
+        "Thu, 26 Nov 2026 10:18:34 +0000 · Listas abiertas de la especialidad de Construcciones Civiles y Edificación | https://rrhheducacion.carm.es/listas-abiertas-de-la-especialidad-de-construcciones-civiles-y-edificacion/"
+      ],
+      "removedCount": 0
+    },
     {
       "id": "aad2fd9b3e65",
       "detectedAt": "2026-11-20T15:41:45Z",
@@ -324,24 +342,6 @@
         "Fri, 02 Oct 2026 06:51:00 +0000 · Listas abiertas para determinadas especialidades | https://rrhheducacion.carm.es/listas-abiertas-para-determinadas-especialidades/"
       ],
       "removedCount": 0
-    },
-    {
-      "id": "42a5e12f73ee",
-      "detectedAt": "2026-10-01T13:46:39Z",
-      "sourceId": "carm-rrhh-feed",
-      "sourceName": "CARM RRHH · Novedades PES e Informática",
-      "sourceUrl": "https://rrhheducacion.carm.es/feed/",
-      "categories": [
-        "convocatoria"
-      ],
-      "status": "review-required",
-      "title": "Cambio oficial detectado: convocatoria",
-      "added": [
-        "Wed, 30 Sep 2026 14:45:42 +0000 · 30/09/2026-Relación de vacantes sin cubrir Secundaria y otros cuerpos | https://rrhheducacion.carm.es/30-09-2026-relacion-de-vacantes-sin-cubrir-secundaria-y-otros-cuerpos/",
-        "Wed, 30 Sep 2026 17:05:22 +0000 · Convocatoria urgente de interinos para cubrir vacantes de la especialidad de Máquinas, Servicios y Producción | https://rrhheducacion.carm.es/convocatoria-urgente-de-interinos-para-cubrir-vacantes-de-la-especialidad-de-maquinas-servicios-y-produccion/",
-        "Wed, 30 Sep 2026 17:05:49 +0000 · Convocatoria urgente de interinos para cubrir vacantes de la especialidad de Navegación e Instalaciones Marinas | https://rrhheducacion.carm.es/convocatoria-urgente-de-interinos-para-cubrir-vacantes-de-la-especialidad-de-navegacion-e-instalaciones-marinas/"
-      ],
-      "removedCount": 0
     }
   ],
   "sources": [
@@ -369,7 +369,7 @@
         "convocatoria",
         "instancia"
       ],
-      "checkedAt": "2026-11-23T18:39:35Z",
+      "checkedAt": "2026-11-26T17:13:58Z",
       "monitorStatus": "active",
       "fingerprint": "78839c62d2cf30eb2ddd27a2c3bb8d1669d2b436f81affbd8702bdb538bfe077",
       "entryCount": 13,
@@ -398,11 +398,14 @@
         "convocatoria",
         "publicaciones"
       ],
-      "checkedAt": "2026-11-23T18:39:35Z",
+      "checkedAt": "2026-11-26T17:13:58Z",
       "monitorStatus": "active",
-      "fingerprint": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-      "entryCount": 0,
-      "entries": []
+      "fingerprint": "d28310e43a7f1d97c9e55311d242d035c78d0dbefb8cc9f0f8747962b00cd52d",
+      "entryCount": 2,
+      "entries": [
+        "Thu, 26 Nov 2026 08:45:48 +0000 · 26/11/2026-Relación vacantes sin cubrir Secundaria y otros cuerpos | https://rrhheducacion.carm.es/26-11-2026-relacion-vacantes-sin-cubrir-secundaria-y-otros-cuerpos/",
+        "Thu, 26 Nov 2026 10:18:34 +0000 · Listas abiertas de la especialidad de Construcciones Civiles y Edificación | https://rrhheducacion.carm.es/listas-abiertas-de-la-especialidad-de-construcciones-civiles-y-edificacion/"
+      ]
     },
     {
       "id": "borm-pes-selectivo",
@@ -413,7 +416,7 @@
         "convocatoria",
         "publicaciones"
       ],
-      "checkedAt": "2026-11-23T18:39:35Z",
+      "checkedAt": "2026-11-26T17:13:58Z",
       "monitorStatus": "active",
       "fingerprint": "9b3c079f5f4cfee1fb0cfd163f837d86c61a2916b891b2565f66cb66e055688c",
       "entryCount": 9,
