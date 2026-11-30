@@ -1,10 +1,26 @@
 {
   "version": 1,
   "initializedAt": "2026-07-21T20:33:31Z",
-  "updatedAt": "2026-11-29T15:48:11Z",
+  "updatedAt": "2026-11-30T19:38:55Z",
   "schedule": "daily",
   "status": "monitoring",
   "alerts": [
+    {
+      "id": "d80ca8095aba",
+      "detectedAt": "2026-11-30T19:38:55Z",
+      "sourceId": "carm-rrhh-feed",
+      "sourceName": "CARM RRHH · Novedades PES e Informática",
+      "sourceUrl": "https://rrhheducacion.carm.es/feed/",
+      "categories": [
+        "convocatoria"
+      ],
+      "status": "review-required",
+      "title": "Cambio oficial detectado: convocatoria",
+      "added": [
+        "Mon, 30 Nov 2026 18:04:53 +0000 · Convocatoria urgente de interinos para cubrir vacantes de la especialidad de Francés (Cuerpo de Profesores de Enseñanza Secundaria) | https://rrhheducacion.carm.es/convocatoria-urgente-de-interinos-para-cubrir-vacantes-de-la-especialidad-de-frances-cuerpo-de-profesores-de-ensenanza-secundaria/"
+      ],
+      "removedCount": 0
+    },
     {
       "id": "e1d5ef005526",
       "detectedAt": "2026-11-26T17:13:58Z",
@@ -325,23 +341,6 @@
         "Mon, 05 Oct 2026 16:50:14 +0000 · Listas abiertas de Navegación e Instalaciones Marinas/Inglés y Máquinas, Servicios y Producción | https://rrhheducacion.carm.es/listas-abiertas-de-navegacion-e-instalaciones-marinas-ingles-y-maquinas-servicios-y-produccion/"
       ],
       "removedCount": 4
-    },
-    {
-      "id": "15f173804b32",
-      "detectedAt": "2026-10-02T13:03:11Z",
-      "sourceId": "carm-rrhh-feed",
-      "sourceName": "CARM RRHH · Novedades PES e Informática",
-      "sourceUrl": "https://rrhheducacion.carm.es/feed/",
-      "categories": [
-        "convocatoria",
-        "publicaciones"
-      ],
-      "status": "review-required",
-      "title": "Cambio oficial detectado: convocatoria, publicaciones",
-      "added": [
-        "Fri, 02 Oct 2026 06:51:00 +0000 · Listas abiertas para determinadas especialidades | https://rrhheducacion.carm.es/listas-abiertas-para-determinadas-especialidades/"
-      ],
-      "removedCount": 0
     }
   ],
   "sources": [
@@ -354,7 +353,7 @@
         "convocatoria",
         "publicaciones"
       ],
-      "checkedAt": "2026-11-29T15:48:11Z",
+      "checkedAt": "2026-11-30T19:38:55Z",
       "monitorStatus": "active",
       "fingerprint": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "entryCount": 0,
@@ -369,7 +368,7 @@
         "convocatoria",
         "instancia"
       ],
-      "checkedAt": "2026-11-29T15:48:11Z",
+      "checkedAt": "2026-11-30T19:38:55Z",
       "monitorStatus": "active",
       "fingerprint": "78839c62d2cf30eb2ddd27a2c3bb8d1669d2b436f81affbd8702bdb538bfe077",
       "entryCount": 13,
@@ -398,11 +397,13 @@
         "convocatoria",
         "publicaciones"
       ],
-      "checkedAt": "2026-11-29T15:48:11Z",
+      "checkedAt": "2026-11-30T19:38:55Z",
       "monitorStatus": "active",
-      "fingerprint": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-      "entryCount": 0,
-      "entries": []
+      "fingerprint": "eba366f752b0b97d084363c7212e64938bb364a8ad77d2e4a3820a8efec72d2c",
+      "entryCount": 1,
+      "entries": [
+        "Mon, 30 Nov 2026 18:04:53 +0000 · Convocatoria urgente de interinos para cubrir vacantes de la especialidad de Francés (Cuerpo de Profesores de Enseñanza Secundaria) | https://rrhheducacion.carm.es/convocatoria-urgente-de-interinos-para-cubrir-vacantes-de-la-especialidad-de-frances-cuerpo-de-profesores-de-ensenanza-secundaria/"
+      ]
     },
     {
       "id": "borm-pes-selectivo",
@@ -413,7 +414,7 @@
         "convocatoria",
         "publicaciones"
       ],
-      "checkedAt": "2026-11-29T15:48:11Z",
+      "checkedAt": "2026-11-30T19:38:55Z",
       "monitorStatus": "active",
       "fingerprint": "9b3c079f5f4cfee1fb0cfd163f837d86c61a2916b891b2565f66cb66e055688c",
       "entryCount": 9,
