@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initializedAt": "2026-07-21T20:33:31Z",
-  "updatedAt": "2026-11-30T19:38:55Z",
+  "updatedAt": "2026-12-03T08:04:15Z",
   "schedule": "daily",
   "status": "monitoring",
   "alerts": [
@@ -353,7 +353,7 @@
         "convocatoria",
         "publicaciones"
       ],
-      "checkedAt": "2026-11-30T19:38:55Z",
+      "checkedAt": "2026-12-03T08:04:15Z",
       "monitorStatus": "active",
       "fingerprint": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "entryCount": 0,
@@ -368,7 +368,7 @@
         "convocatoria",
         "instancia"
       ],
-      "checkedAt": "2026-11-30T19:38:55Z",
+      "checkedAt": "2026-12-03T08:04:15Z",
       "monitorStatus": "active",
       "fingerprint": "78839c62d2cf30eb2ddd27a2c3bb8d1669d2b436f81affbd8702bdb538bfe077",
       "entryCount": 13,
@@ -397,13 +397,11 @@
         "convocatoria",
         "publicaciones"
       ],
-      "checkedAt": "2026-11-30T19:38:55Z",
+      "checkedAt": "2026-12-03T08:04:15Z",
       "monitorStatus": "active",
-      "fingerprint": "eba366f752b0b97d084363c7212e64938bb364a8ad77d2e4a3820a8efec72d2c",
-      "entryCount": 1,
-      "entries": [
-        "Mon, 30 Nov 2026 18:04:53 +0000 · Convocatoria urgente de interinos para cubrir vacantes de la especialidad de Francés (Cuerpo de Profesores de Enseñanza Secundaria) | https://rrhheducacion.carm.es/convocatoria-urgente-de-interinos-para-cubrir-vacantes-de-la-especialidad-de-frances-cuerpo-de-profesores-de-ensenanza-secundaria/"
-      ]
+      "fingerprint": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "entryCount": 0,
+      "entries": []
     },
     {
       "id": "borm-pes-selectivo",
@@ -414,7 +412,7 @@
         "convocatoria",
         "publicaciones"
       ],
-      "checkedAt": "2026-11-30T19:38:55Z",
+      "checkedAt": "2026-12-03T08:04:15Z",
       "monitorStatus": "active",
       "fingerprint": "9b3c079f5f4cfee1fb0cfd163f837d86c61a2916b891b2565f66cb66e055688c",
       "entryCount": 9,
