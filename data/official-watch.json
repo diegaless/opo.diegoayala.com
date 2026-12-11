@@ -1,10 +1,27 @@
 {
   "version": 1,
   "initializedAt": "2026-07-21T20:33:31Z",
-  "updatedAt": "2026-12-03T08:04:15Z",
+  "updatedAt": "2026-12-11T23:50:46Z",
   "schedule": "daily",
   "status": "monitoring",
   "alerts": [
+    {
+      "id": "dc72abda6e74",
+      "detectedAt": "2026-12-11T23:50:46Z",
+      "sourceId": "carm-rrhh-feed",
+      "sourceName": "CARM RRHH · Novedades PES e Informática",
+      "sourceUrl": "https://rrhheducacion.carm.es/feed/",
+      "categories": [
+        "convocatoria",
+        "publicaciones"
+      ],
+      "status": "review-required",
+      "title": "Cambio oficial detectado: convocatoria, publicaciones",
+      "added": [
+        "Fri, 11 Dec 2026 22:55:19 +0000 · STERM – Distribución provisional de plazas por especialidad – oposiciones 2027 | https://rrhheducacion.carm.es/sterm-distribucion-provisional-de-plazas-por-especialidad-oposiciones-2027/"
+      ],
+      "removedCount": 0
+    },
     {
       "id": "d80ca8095aba",
       "detectedAt": "2026-11-30T19:38:55Z",
@@ -324,23 +341,6 @@
         "Wed, 07 Oct 2026 12:57:01 +0000 · 07/10/2026-Relación de vacantes sin cubrir Secundaria y otros cuerpos | https://rrhheducacion.carm.es/07-10-2026-relacion-de-vacantes-sin-cubrir-secundaria-y-otros-cuerpos/"
       ],
       "removedCount": 1
-    },
-    {
-      "id": "392f07265b88",
-      "detectedAt": "2026-10-06T13:31:58Z",
-      "sourceId": "carm-rrhh-feed",
-      "sourceName": "CARM RRHH · Novedades PES e Informática",
-      "sourceUrl": "https://rrhheducacion.carm.es/feed/",
-      "categories": [
-        "convocatoria",
-        "publicaciones"
-      ],
-      "status": "review-required",
-      "title": "Cambio oficial detectado: convocatoria, publicaciones",
-      "added": [
-        "Mon, 05 Oct 2026 16:50:14 +0000 · Listas abiertas de Navegación e Instalaciones Marinas/Inglés y Máquinas, Servicios y Producción | https://rrhheducacion.carm.es/listas-abiertas-de-navegacion-e-instalaciones-marinas-ingles-y-maquinas-servicios-y-produccion/"
-      ],
-      "removedCount": 4
     }
   ],
   "sources": [
@@ -353,7 +353,7 @@
         "convocatoria",
         "publicaciones"
       ],
-      "checkedAt": "2026-12-03T08:04:15Z",
+      "checkedAt": "2026-12-11T23:50:46Z",
       "monitorStatus": "active",
       "fingerprint": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "entryCount": 0,
@@ -368,7 +368,7 @@
         "convocatoria",
         "instancia"
       ],
-      "checkedAt": "2026-12-03T08:04:15Z",
+      "checkedAt": "2026-12-11T23:50:46Z",
       "monitorStatus": "active",
       "fingerprint": "78839c62d2cf30eb2ddd27a2c3bb8d1669d2b436f81affbd8702bdb538bfe077",
       "entryCount": 13,
@@ -397,11 +397,13 @@
         "convocatoria",
         "publicaciones"
       ],
-      "checkedAt": "2026-12-03T08:04:15Z",
+      "checkedAt": "2026-12-11T23:50:46Z",
       "monitorStatus": "active",
-      "fingerprint": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-      "entryCount": 0,
-      "entries": []
+      "fingerprint": "4d60bf2f9bd38adcba5120c68612d875d4ff9fd0c090874f7597789a349285f9",
+      "entryCount": 1,
+      "entries": [
+        "Fri, 11 Dec 2026 22:55:19 +0000 · STERM – Distribución provisional de plazas por especialidad – oposiciones 2027 | https://rrhheducacion.carm.es/sterm-distribucion-provisional-de-plazas-por-especialidad-oposiciones-2027/"
+      ]
     },
     {
       "id": "borm-pes-selectivo",
@@ -412,7 +414,7 @@
         "convocatoria",
         "publicaciones"
       ],
-      "checkedAt": "2026-12-03T08:04:15Z",
+      "checkedAt": "2026-12-11T23:50:46Z",
       "monitorStatus": "active",
       "fingerprint": "9b3c079f5f4cfee1fb0cfd163f837d86c61a2916b891b2565f66cb66e055688c",
       "entryCount": 9,
