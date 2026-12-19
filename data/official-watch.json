@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initializedAt": "2026-07-21T20:33:31Z",
-  "updatedAt": "2026-12-15T02:29:20Z",
+  "updatedAt": "2026-12-19T12:40:06Z",
   "schedule": "daily",
   "status": "monitoring",
   "alerts": [
@@ -352,7 +352,7 @@
         "convocatoria",
         "publicaciones"
       ],
-      "checkedAt": "2026-12-15T02:29:20Z",
+      "checkedAt": "2026-12-19T12:40:06Z",
       "monitorStatus": "active",
       "fingerprint": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "entryCount": 0,
@@ -367,7 +367,7 @@
         "convocatoria",
         "instancia"
       ],
-      "checkedAt": "2026-12-15T02:29:20Z",
+      "checkedAt": "2026-12-19T12:40:06Z",
       "monitorStatus": "active",
       "fingerprint": "78839c62d2cf30eb2ddd27a2c3bb8d1669d2b436f81affbd8702bdb538bfe077",
       "entryCount": 13,
@@ -396,12 +396,11 @@
         "convocatoria",
         "publicaciones"
       ],
-      "checkedAt": "2026-12-15T02:29:20Z",
+      "checkedAt": "2026-12-19T12:40:06Z",
       "monitorStatus": "active",
-      "fingerprint": "acb564abe6d8b55fdded17415b3403d28536d97f454995543df57b40a6c7112c",
-      "entryCount": 2,
+      "fingerprint": "1bcbba44872a430c32d29f62685803a23255daf03b4dc656f0a273d3a6656373",
+      "entryCount": 1,
       "entries": [
-        "Fri, 11 Dec 2026 22:55:19 +0000 · STERM – Distribución provisional de plazas por especialidad – oposiciones 2027 | https://rrhheducacion.carm.es/sterm-distribucion-provisional-de-plazas-por-especialidad-oposiciones-2027/",
         "Mon, 14 Dec 2026 22:55:31 +0000 · STERM – vota NO a la convocatoria de oposiciones de Secundaria y otros cuerpos de 2027 | https://rrhheducacion.carm.es/sterm-vota-no-a-la-convocatoria-de-oposiciones-de-secundaria-y-otros-cuerpos-de-2027/"
       ]
     },
@@ -414,7 +413,7 @@
         "convocatoria",
         "publicaciones"
       ],
-      "checkedAt": "2026-12-15T02:29:20Z",
+      "checkedAt": "2026-12-19T12:40:06Z",
       "monitorStatus": "active",
       "fingerprint": "9b3c079f5f4cfee1fb0cfd163f837d86c61a2916b891b2565f66cb66e055688c",
       "entryCount": 9,
