@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initializedAt": "2026-07-21T20:33:31Z",
-  "updatedAt": "2026-12-21T15:59:19Z",
+  "updatedAt": "2026-12-22T14:29:34Z",
   "schedule": "daily",
   "status": "monitoring",
   "alerts": [
@@ -352,7 +352,7 @@
         "convocatoria",
         "publicaciones"
       ],
-      "checkedAt": "2026-12-21T15:59:19Z",
+      "checkedAt": "2026-12-22T14:29:34Z",
       "monitorStatus": "active",
       "fingerprint": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "entryCount": 0,
@@ -367,7 +367,7 @@
         "convocatoria",
         "instancia"
       ],
-      "checkedAt": "2026-12-21T15:59:19Z",
+      "checkedAt": "2026-12-22T14:29:34Z",
       "monitorStatus": "active",
       "fingerprint": "78839c62d2cf30eb2ddd27a2c3bb8d1669d2b436f81affbd8702bdb538bfe077",
       "entryCount": 13,
@@ -396,13 +396,11 @@
         "convocatoria",
         "publicaciones"
       ],
-      "checkedAt": "2026-12-21T15:59:19Z",
+      "checkedAt": "2026-12-22T14:29:34Z",
       "monitorStatus": "active",
-      "fingerprint": "1bcbba44872a430c32d29f62685803a23255daf03b4dc656f0a273d3a6656373",
-      "entryCount": 1,
-      "entries": [
-        "Mon, 14 Dec 2026 22:55:31 +0000 · STERM – vota NO a la convocatoria de oposiciones de Secundaria y otros cuerpos de 2027 | https://rrhheducacion.carm.es/sterm-vota-no-a-la-convocatoria-de-oposiciones-de-secundaria-y-otros-cuerpos-de-2027/"
-      ]
+      "fingerprint": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "entryCount": 0,
+      "entries": []
     },
     {
       "id": "borm-pes-selectivo",
@@ -413,7 +411,7 @@
         "convocatoria",
         "publicaciones"
       ],
-      "checkedAt": "2026-12-21T15:59:19Z",
+      "checkedAt": "2026-12-22T14:29:34Z",
       "monitorStatus": "active",
       "fingerprint": "cde0004d863a8f65429602f57aee4bce06e317966a05fe7859c213a1b1533188",
       "entryCount": 10,
