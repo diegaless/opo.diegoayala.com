@@ -1,10 +1,45 @@
 {
   "version": 1,
   "initializedAt": "2026-07-21T20:33:31Z",
-  "updatedAt": "2026-12-22T14:29:34Z",
+  "updatedAt": "2026-12-23T14:13:03Z",
   "schedule": "daily",
   "status": "monitoring",
   "alerts": [
+    {
+      "id": "d955cb2c08c5",
+      "detectedAt": "2026-12-23T14:13:03Z",
+      "sourceId": "borm-pes-selectivo",
+      "sourceName": "BORM · Procesos selectivos PES",
+      "sourceUrl": "https://www.borm.es/#/home/buscador",
+      "categories": [
+        "convocatoria"
+      ],
+      "status": "review-required",
+      "title": "Cambio oficial detectado: convocatoria",
+      "added": [
+        "23-12-2026 · Orden de 18 de diciembre de 2026 por la que se establecen las bases reguladoras y la convocatoria de los procedimientos selectivos para el ingreso, accesos y adquisición de nuevas especialidades en los Cuerpos de Profesores de Enseñanza Secundaria, Profesores Especialistas en Sectores Singulares de Formación Profesional, Profesores de Escuelas Oficiales de Idiomas, Profesores de Música y Artes Escénicas y Profesores de Artes Plásticas y Diseño, a celebrar en el año 2027, y la elaboración de la lista de interinidad para el curso 2027-2028, en el ámbito de gestión de la Comunidad Autónoma de la Región de Murcia. | https://www.borm.es/services/anuncio/847132/pdf"
+      ],
+      "removedCount": 0
+    },
+    {
+      "id": "c898fa0bfb39",
+      "detectedAt": "2026-12-23T14:13:03Z",
+      "sourceId": "carm-procedimiento-1895",
+      "sourceName": "CARM · Procedimiento PES 1895",
+      "sourceUrl": "https://sede.carm.es/web/pagina?IDCONTENIDO=1895&IDTIPO=240",
+      "categories": [
+        "convocatoria",
+        "criterios"
+      ],
+      "status": "review-required",
+      "title": "Cambio oficial detectado: convocatoria, criterios",
+      "added": [
+        "Anexo XX.- Criterios de valoración específicos de las especialidades del Cuerpo de Profesores de Enseñanza Secundaria",
+        "Anexo XX.- Criterios de valoración específicos de las especialidades del Cuerpo de Profesores de Enseñanza Secundaria | https://sede.carm.es/documentos/1895/anexo XX.pdf",
+        "Orden de 18 de diciembre de 2026 por la que se establecen las bases reguladoras y la convocatoria de los procedimientos selectivos para el ingreso, accesos y adquisición de nuevas especialidades en los Cuerpos de Profesores de Enseñanza Secundaria, Profesores Especialistas en Sectores Singulares de Formación Profesional, Profesores de Escuelas Oficiales de Idiomas, Profesores de Música y Artes Escénicas y Profesores de Artes Plásticas y Diseño, a celebrar en el año 2027, y la elaboración de la lista de interinidad para el curso 2027-2028, en el ámbito de gestión de la Comunidad Autónoma de la Región de Murcia. | https://www.borm.es/services/anuncio/ano/2026/numero/6448/pdf"
+      ],
+      "removedCount": 7
+    },
     {
       "id": "ba874520e0d2",
       "detectedAt": "2026-12-21T15:59:19Z",
@@ -306,40 +341,6 @@
         "Wed, 21 Oct 2026 14:14:38 +0000 · 21/10/2026-Relación de vacantes sin cubrir Secundaria y otros cuerpos | https://rrhheducacion.carm.es/21-10-2026-relacion-de-vacantes-sin-cubrir-secundaria-y-otros-cuerpos/"
       ],
       "removedCount": 1
-    },
-    {
-      "id": "75c73fe53ca2",
-      "detectedAt": "2026-10-21T12:13:39Z",
-      "sourceId": "carm-rrhh-feed",
-      "sourceName": "CARM RRHH · Novedades PES e Informática",
-      "sourceUrl": "https://rrhheducacion.carm.es/feed/",
-      "categories": [
-        "convocatoria",
-        "publicaciones"
-      ],
-      "status": "review-required",
-      "title": "Cambio oficial detectado: convocatoria, publicaciones",
-      "added": [
-        "Tue, 20 Oct 2026 12:32:39 +0000 · 20/10/2026 Acto de adjudicación telemático voluntario con especialidades de participación obligatoria Secundaria y otros cuerpos | https://rrhheducacion.carm.es/20-10-2026-acto-de-adjudicacion-telematico-voluntario-con-especialidades-de-participacion-obligatoria-secundaria-y-otros-cuerpos/"
-      ],
-      "removedCount": 0
-    },
-    {
-      "id": "c853dd9fa908",
-      "detectedAt": "2026-10-16T11:47:50Z",
-      "sourceId": "carm-rrhh-feed",
-      "sourceName": "CARM RRHH · Novedades PES e Informática",
-      "sourceUrl": "https://rrhheducacion.carm.es/feed/",
-      "categories": [
-        "convocatoria",
-        "publicaciones"
-      ],
-      "status": "review-required",
-      "title": "Cambio oficial detectado: convocatoria, publicaciones",
-      "added": [
-        "Fri, 16 Oct 2026 06:29:49 +0000 · 16/10/2026-Relación de vacantes sin cubrir Secundaria y otros cuerpos | https://rrhheducacion.carm.es/16-10-2026-relacion-de-vacantes-sin-cubrir-secundaria-y-otros-cuerpos/"
-      ],
-      "removedCount": 0
     }
   ],
   "sources": [
@@ -352,7 +353,7 @@
         "convocatoria",
         "publicaciones"
       ],
-      "checkedAt": "2026-12-22T14:29:34Z",
+      "checkedAt": "2026-12-23T14:13:03Z",
       "monitorStatus": "active",
       "fingerprint": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "entryCount": 0,
@@ -367,21 +368,17 @@
         "convocatoria",
         "instancia"
       ],
-      "checkedAt": "2026-12-22T14:29:34Z",
+      "checkedAt": "2026-12-23T14:13:03Z",
       "monitorStatus": "active",
-      "fingerprint": "78839c62d2cf30eb2ddd27a2c3bb8d1669d2b436f81affbd8702bdb538bfe077",
-      "entryCount": 13,
+      "fingerprint": "f52979aaf70627c9938c09fc4881821a5b7d1dfd88abf4d3890b27d41ce7250f",
+      "entryCount": 9,
       "entries": [
-        "Corrección de errores de 22 de noviembre de 2024 de la Orden de 20 de noviembre de 2024 por la que se establecen las bases reguladoras y la convocatoria de los procedimientos selectivos para el ingreso, acceso y adquisición de nuevas especialidades en los Cuerpos de Profesores de Enseñanza Secundaria, y otros cuerpos docentes a celebrar en 2025",
-        "Corrección de errores de 22 de noviembre de 2024 de la Orden de 20 de noviembre de 2024 por la que se establecen las bases reguladoras y la convocatoria de los procedimientos selectivos para el ingreso, acceso y adquisición de nuevas especialidades en los Cuerpos de Profesores de Enseñanza Secundaria, y otros cuerpos docentes a celebrar en 2025 | https://www.borm.es/services/anuncio/ano/2024/numero/5862/pdf",
-        "Corrección de errores de la Orden de 30 de abril de 2025 por la que se nombran los órganos de selección que han de valorar los procedimientos selectivos convocados por Orden de 20 de noviembre de 2024, para ingreso, acceso y adquisición de nuevas especialidades, en los Cuerpos de Profesores de Enseñanza Secundaria, de EOI, Especialistas en Sectores Singulares de FP, Música y Artes Escénicas y Artes Plásticas y Diseño, y la elaboración de la lista de interinos para 2025-2026 | https://www.carm.es/web/pagina?IDCONTENIDO=74205&IDTIPO=100",
+        "Anexo XX.- Criterios de valoración específicos de las especialidades del Cuerpo de Profesores de Enseñanza Secundaria",
+        "Anexo XX.- Criterios de valoración específicos de las especialidades del Cuerpo de Profesores de Enseñanza Secundaria | https://sede.carm.es/documentos/1895/anexo XX.pdf",
         "Oposiciones al Cuerpo de Profesores de Secundaria y otros Cuerpos. (código 1895) (SIA 207408)",
+        "Orden de 18 de diciembre de 2026 por la que se establecen las bases reguladoras y la convocatoria de los procedimientos selectivos para el ingreso, accesos y adquisición de nuevas especialidades en los Cuerpos de Profesores de Enseñanza Secundaria, Profesores Especialistas en Sectores Singulares de Formación Profesional, Profesores de Escuelas Oficiales de Idiomas, Profesores de Música y Artes Escénicas y Profesores de Artes Plásticas y Diseño, a celebrar en el año 2027, y la elaboración de la lista de interinidad para el curso 2027-2028, en el ámbito de gestión de la Comunidad Autónoma de la Región de Murcia. | https://www.borm.es/services/anuncio/ano/2026/numero/6448/pdf",
         "Orden de 20 de noviembre de 2024 por la que se establecen las bases reguladoras y la convocatoria de los procedimientos selectivos para el ingreso, acceso y adquisición de nuevas especialidades en los Cuerpos de Profesores de Enseñanza Secundaria, Profesores Especialistas en Sectores Singulares de Formación Profesional, Profesores de Escuelas Oficiales de Idiomas, Profesores de Música y Artes Escénicas y Profesores de Artes Plásticas y Diseño, a celebrar en el año 2025, y la elaboración de la lista de interinos para el curso 2025-2026, en el ámbito de gestión de la Comunidad Autónoma de la Región de Murcia. | https://www.borm.es/services/anuncio/ano/2024/numero/5838/pdf",
-        "Orden de 25 de julio de 2025 de la Consejería de Educación y Formación Profesional por la que se declaran aprobadas las listas de aspirantes seleccionados en los procedimientos selectivos para el ingreso y acceso en los Cuerpos de Profesores de Enseñanza Secundaria, Profesores Especialistas en Sectores Singulares de Formación Profesional, Profesores de E.O.I., Profesores de Música y Artes Escénicas y Profesores de Artes Plásticas y Diseño, convocados por Orden de 20 de noviembre de 2024 | https://www.carm.es/web/descarga?ARCHIVO=ORDEN+Y+ANEXO+SELECCIONADOS+%28COPIA%29.pdf&ALIAS=ARCH&IDCONTENIDO=200453&IDTIPO=60",
-        "Orden de 30 de abril de 2025 por la que se nombran los órganos de selección que han de valorar los procedimientos selectivos convocados por Orden de 20 de noviembre de 2024, para ingreso, acceso y adquisición de nuevas especialidades, en los Cuerpos de Profesores de Enseñanza Secundaria, de EOI, Especialistas en Sectores Singulares de FP, Música y Artes Escénicas y Artes Plásticas y Diseño, y la elaboración de la lista de interinos para 2025-2026 | http://servicios.educarm.es/templates/portal/ficheros/websDinamicas/45/1990%20Nombramiento%20de%20trib%20BORM%205-5-25.pdf",
         "Queda prohibido a los aspirantes el acceso a las aulas donde tenga lugar el acto de presentación o las pruebas de la fase de oposición con soportes electrónicos, teléfonos móviles o aparatos susceptibles de tener conexión informática o con el exterior. Se incluyen entre los soportes electrónicos los denominados relojes inteligentes o smartwatches.",
-        "Resolución de 30 de abril de 2025 de la Dirección General de Recursos Humanos, Planificación Educativa e Innovación, por la que se aprueba la relación definitiva de aspirantes admitidos y excluidos a los procedimientos selectivos para ingreso, acceso y adquisición de nuevas especialidades en los Cuerpos de Profesores de Enseñanza Secundaria y otros cuerpos convocados por Orden de la Consejería de Educación y Formación Profesional de 20 de noviembre de 2024 | https://www.carm.es/web/descarga?ARCHIVO=RESOLUCION+Y+ANEXOS+%28COPIA%29.pdf&ALIAS=ARCH&IDCONTENIDO=198016&IDTIPO=60",
-        "Resolución de 31 de marzo de 2025 de la Dirección General de Recursos Humanos, Planificación Educativa e Innovación, por la que se aprueba la relación provisional de aspirantes admitidos y excluidos a los procedimientos selectivos para ingreso, acceso y adquisición de nuevas especialidades en los Cuerpos de Profesores de Enseñanza Secundaria y otros cuerpos convocados por Orden de la Consejería de Educación y Formación Profesional de 20 de noviembre de 2024 | https://www.carm.es/web/descarga?ARCHIVO=RESOLUCI%C3%93N+PROVISIONAL+Y+ANEXOS.pdf&ALIAS=ARCH&IDCONTENIDO=197249",
         "Resolución de la Dirección General de Regeneración y Modernización Administrativa, por la que se aprueba el Formulario Electrónico Específico solicitado por la Dirección General de Planificación Educativa y Recursos Humanos, número 1895 para el procedimiento: Oposiciones al Cuerpo de Profesores de Secundaria y otros Cuerpos.",
         "Resolución de la Dirección General de Regeneración y Modernización Administrativa, por la que se aprueba el Formulario Electrónico Específico solicitado por la Dirección General de Planificación Educativa y Recursos Humanos, número 1895 para el procedimiento: Oposiciones al Cuerpo de Profesores de Secundaria y otros Cuerpos. | https://sede.carm.es/web/descarga?ARCHIVO=20200226_Resolucion_formulario_espec%C3%ADfico_P-1895_Oposici+%28COPIA%29.pdf&ALIAS=ARCH&IDCONTENIDO=161539&IDTIPO=60",
         "Sede electrónica de la Administración Pública de la C.A.R.M. - Oposiciones al Cuerpo de Profesores de Secundaria y otros Cuerpos."
@@ -396,7 +393,7 @@
         "convocatoria",
         "publicaciones"
       ],
-      "checkedAt": "2026-12-22T14:29:34Z",
+      "checkedAt": "2026-12-23T14:13:03Z",
       "monitorStatus": "active",
       "fingerprint": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "entryCount": 0,
@@ -411,10 +408,10 @@
         "convocatoria",
         "publicaciones"
       ],
-      "checkedAt": "2026-12-22T14:29:34Z",
+      "checkedAt": "2026-12-23T14:13:03Z",
       "monitorStatus": "active",
-      "fingerprint": "cde0004d863a8f65429602f57aee4bce06e317966a05fe7859c213a1b1533188",
-      "entryCount": 10,
+      "fingerprint": "d29ccb1d0eda50c4ce64670a58d5fcd3547a4d269fb7498884589a27c0c97ef2",
+      "entryCount": 11,
       "entries": [
         "02-03-2024 · Orden de 20 de febrero de 2024, por la que se modifica la Orden de 28 de septiembre de 2023, de la Consejería de Educación, Formación Profesional y Empleo por la que se nombran funcionarios en prácticas a los aspirantes seleccionados en el procedimiento selectivo de estabilización, en aplicación de la Ley 20/2021 de medidas urgentes para la reducción de la temporalidad en el empleo público, para ingreso en los cuerpos de Profesores de Enseñanza Secundaria, Profesores de Escuelas Oficiales de Idiomas, Profesores Especialistas en Sectores Singulares de Formación Profesional, Profesores de Música y Artes Escénicas y Profesores de Artes Plásticas y Diseño, convocados por Orden de 23 de diciembre de 2022. | https://www.borm.es/services/anuncio/825053/pdf",
         "05-05-2025 · Orden de 30 de abril de 2025 por la que se nombran los órganos de selección que han de valorar los procedimientos selectivos convocados por Orden de 20 de noviembre de 2024, para ingreso, acceso y adquisición de nuevas especialidades, en los Cuerpos de Profesores de Enseñanza Secundaria, Profesores de Escuelas Oficiales de Idiomas, Profesores Especialistas en Sectores Singulares de Formación Profesional, Profesores de Música y Artes Escénicas y Profesores de Artes Plásticas y Diseño, y la elaboración de las listas de interinidad para el curso 2025-2026. | https://www.borm.es/services/anuncio/835993/pdf",
@@ -425,6 +422,7 @@
         "21-12-2026 · Resolución de 17 de diciembre de 2026 por la que se dispone la publicación en el Boletín Oficial de la Región de Murcia del acuerdo de Consejo de Gobierno de 17 de diciembre de 2026 por el que se establecen criterios generales en relación con los procedimientos selectivos para ingreso, accesos y adquisición de nuevas especialidades en los Cuerpos de Profesores de Enseñanza Secundaria, Profesores Especialistas en Sectores Singulares de Formación Profesional, Profesores de Escuelas Oficiales de Idiomas, Profesores de Música y Artes Escénicas y Profesores de Artes Plásticas y Diseño, a celebrar en el año 2027, en aquellos aspectos en los que no se ha llegado a acuerdo con las organizaciones sindicales presentes en la Mesa Sectorial de Educación. | https://www.borm.es/services/anuncio/847031/pdf",
         "22-11-2024 · Corrección de errores de 22 de noviembre de 2024 de la Orden de 20 de noviembre de 2024 por la que se establecen las bases reguladoras y la convocatoria de los procedimientos selectivos para el ingreso, acceso y adquisición de nuevas especialidades en los Cuerpos de Profesores de Enseñanza Secundaria, Profesores Especialistas en Sectores Singulares de Formación Profesional, Profesores de Escuelas Oficiales de Idiomas, Profesores de Música y Artes Escénicas y Profesores de Artes Plásticas y Diseño, a celebrar en el año 2025, y la elaboración de la lista de interinos para el curso 2025-2026, en el ámbito de gestión de la Comunidad Autónoma de la Región de Murcia. | https://www.borm.es/services/anuncio/831976/pdf",
         "22-11-2024 · Orden de 20 de noviembre de 2024 por la que se establecen las bases reguladoras y la convocatoria de los procedimientos selectivos para el ingreso, acceso y adquisición de nuevas especialidades en los Cuerpos de Profesores de Enseñanza Secundaria, Profesores Especialistas en Sectores Singulares de Formación Profesional, Profesores de Escuelas Oficiales de Idiomas, Profesores de Música y Artes Escénicas y Profesores de Artes Plásticas y Diseño, a celebrar en el año 2025, y la elaboración de la lista de interinos para el curso 2025-2026, en el ámbito de gestión de la Comunidad Autónoma de la Región de Murcia. | https://www.borm.es/services/anuncio/831952/pdf",
+        "23-12-2026 · Orden de 18 de diciembre de 2026 por la que se establecen las bases reguladoras y la convocatoria de los procedimientos selectivos para el ingreso, accesos y adquisición de nuevas especialidades en los Cuerpos de Profesores de Enseñanza Secundaria, Profesores Especialistas en Sectores Singulares de Formación Profesional, Profesores de Escuelas Oficiales de Idiomas, Profesores de Música y Artes Escénicas y Profesores de Artes Plásticas y Diseño, a celebrar en el año 2027, y la elaboración de la lista de interinidad para el curso 2027-2028, en el ámbito de gestión de la Comunidad Autónoma de la Región de Murcia. | https://www.borm.es/services/anuncio/847132/pdf",
         "29-07-2024 · Corrección de error de 19 de julio de 2024 de la Orden de 26 de junio de 2024 de la Consejería de Educación, Formación Profesional y Empleo por la que se modifica la orden por la que se publican las listas definitivas de aspirantes seleccionados en los procedimientos selectivos extraordinarios de estabilización para el ingreso mediante concurso de méritos a los cuerpos de profesores de Enseñanza Secundaria, profesores de Escuelas Oficiales de Idiomas, profesores especialistas en sectores singulares de Formación Profesional, Catedráticos de Música y Artes Escénicas, profesores de Música y Artes Escénicas, profesores de Artes Plásticas y Diseño, Maestros de Taller de Artes Plásticas y Diseño y Maestros, para plazas del ámbito educativo de la Región de Murcia, convocados por Orden de 11 de noviembre de 2022 (BORM de 18 de noviembre). | https://www.borm.es/services/anuncio/829053/pdf"
       ]
     }
